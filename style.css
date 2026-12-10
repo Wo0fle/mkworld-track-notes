@@ -90,6 +90,10 @@ input[list] {
     filter: drop-shadow(5px 5px 5px rgba(0,0,0,0.7));
 }
 
+.red {
+    color: red;
+}
+
 @media (max-width: 768px) {
     .pic-container {
         flex-direction: column;
