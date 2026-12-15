@@ -17,4 +17,4 @@ jobs:
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MKWORLD_TRACK_NOTES }}
-          projectId: mkworld-track-notes
+          projectId: sebys-mkworld-track-notes
